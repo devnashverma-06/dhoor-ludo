@@ -1,0 +1,10 @@
+{
+  "name": "DHOOR Online Ludo",
+  "short_name": "DHOOR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101a2c",
+  "theme_color": "#17243a",
+  "orientation": "portrait",
+  "icons": []
+}
